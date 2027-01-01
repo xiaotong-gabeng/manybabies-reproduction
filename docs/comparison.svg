@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img">
+<title>Infant-directed speech preference. Cohen’s d z with 95% confidence intervals.</title>
+<rect width="800" height="300" rx="15" fill="#fffdf8"/>
+<g font-family="Arial,sans-serif" fill="#242543" font-size="17">
+<text x="28" y="38" font-weight="bold">Analysis</text>
+<text x="573" y="38" font-weight="bold">Effect [95% CI]</text>
+<path d="M216 55 V234" stroke="#55556f" stroke-dasharray="4 3"/>
+<text x="216" y="260" text-anchor="middle">0.0</text>
+<path d="M280 55 V234" stroke="#e6e2db" stroke-dasharray="4 3"/>
+<text x="280" y="260" text-anchor="middle">0.1</text>
+<path d="M344 55 V234" stroke="#e6e2db" stroke-dasharray="4 3"/>
+<text x="344" y="260" text-anchor="middle">0.2</text>
+<path d="M408 55 V234" stroke="#e6e2db" stroke-dasharray="4 3"/>
+<text x="408" y="260" text-anchor="middle">0.3</text>
+<path d="M472 55 V234" stroke="#e6e2db" stroke-dasharray="4 3"/>
+<text x="472" y="260" text-anchor="middle">0.4</text>
+<path d="M536 55 V234" stroke="#e6e2db" stroke-dasharray="4 3"/>
+<text x="536" y="260" text-anchor="middle">0.5</text>
+<text x="28" y="88" fill="#60617a" font-weight="bold">Paper</text>
+<path d="M401.6 82 H484.8 M401.6 76 v12 M484.8 76 v12" stroke="#60617a" stroke-width="3"/>
+<circle cx="440.0" cy="82" r="7" fill="#60617a"/>
+<text x="573" y="88">0.35 [0.29, 0.42]</text>
+<text x="28" y="150" fill="#5042ae" font-weight="bold">Reproduction</text>
+<path d="M400.6604939930257 144 H483.7936046743848 M400.6604939930257 138 v12 M483.7936046743848 138 v12" stroke="#5042ae" stroke-width="3"/>
+<circle cx="442.2270493337053" cy="144" r="7" fill="#5042ae"/>
+<text x="573" y="150">0.353 [0.289, 0.418]</text>
+<text x="28" y="212" fill="#007767" font-weight="bold">Paired data only</text>
+<path d="M392.538125185003 206 H477.97035359821007 M392.538125185003 200 v12 M477.97035359821007 200 v12" stroke="#007767" stroke-width="3"/>
+<circle cx="435.2542393916066" cy="206" r="7" fill="#007767"/>
+<text x="573" y="212">0.343 [0.276, 0.409]</text>
+<text x="376" y="288" text-anchor="middle" font-size="15">Cohen’s d<tspan baseline-shift="sub" font-size="12">z</tspan> → longer looking during infant-directed speech</text>
+</g></svg>

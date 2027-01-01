@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How long do infants look? · ManyBabies 1 reproduction</title>
+<link rel="stylesheet" href="style.css">
+<main>
+  <nav><b><span aria-hidden="true">◖◗</span> Developmental psychology</b>
+    <a href="https://github.com/xiaotong-gabeng/manybabies-reproduction">Code &amp; report ↗</a></nav>
+  <header>
+    <div class="tag">ManyBabies 1 &nbsp; / &nbsp; Computational reproduction</div>
+    <h1>Do infants look longer when speech is directed at them?</h1>
+    <p>On average, yes. Starting from the consortium’s public trial pairs, this analysis recovered the reported preference for infant-directed over adult-directed speech.</p>
+  </header>
+  <section class="panel">
+    <div class="row"><h2>One result, two counting rules</h2><span class="badge">Matches paper to 2 decimals</span></div>
+    <img src="comparison.svg" alt="Paper 0.35 [0.29, 0.42]. Reproduction 0.353 [0.289, 0.418]. Paired data only 0.343 [0.276, 0.409].">
+    <table aria-label="Estimates and confidence intervals">
+      <thead><tr><th>Analysis</th><th>Effect</th><th>95% CI</th></tr></thead>
+      <tbody>
+        <tr><th>Paper</th><td>0.35</td><td>0.29–0.42</td></tr>
+        <tr><th>Original rule</th><td>0.353</td><td>0.289–0.418</td></tr>
+        <tr><th>Paired only</th><td>0.343</td><td>0.276–0.409</td></tr>
+      </tbody>
+    </table>
+    <div class="controls" role="group" aria-label="Counting rule">
+      <button aria-pressed="true" data-mode="primary">Original rule</button>
+      <button aria-pressed="false" data-mode="complete">Paired data only</button>
+    </div>
+    <div id="summary" aria-live="polite">Loading results…</div>
+    <p class="small">Estimates show standardized differences in looking time with 95% confidence intervals. A positive value favors infant-directed speech. The units are standard deviations, not seconds.</p>
+  </section>
+  <section class="audit">
+    <div class="tag">01 &nbsp; / &nbsp; Who counts?</div>
+    <h2>152 infants change the denominator</h2>
+    <p>Of 2,329 infants in the processed file, 2,177 had at least one complete speech pair. For 1,373 infants the mean difference was positive. How should we describe that proportion?</p>
+    <div class="bar"><b>All infants in file</b><strong>58.95%</strong><meter min="0" max="2329" value="1373">58.95%</meter></div>
+    <div class="bar"><b>Infants with pairs</b><strong>63.07%</strong><meter min="0" max="2177" value="1373">63.07%</meter></div>
+    <p class="small">Both use the same numerator. A missing pair tells us nothing about an infant’s preference. These percentages describe the full file before the group-size threshold.</p>
+  </section>
+  <section class="audit">
+    <div class="tag">02 &nbsp; / &nbsp; Robustness</div>
+    <h2>Could one lab drive the result?</h2>
+    <p>Dots rise from lowest to highest estimate. Each represents a new fit after removing all groups from one contributing lab. The line marks the full estimate. The 65 refits range from 0.336 to 0.370. Every estimate stays positive.</p>
+    <div id="dots"></div>
+    <label for="rank">Inspect refits ordered by effect size</label>
+    <input type="range" id="rank" min="1" max="65" value="1">
+    <output for="rank" id="detail"></output>
+    <p class="small">This zoomed scale shows differences between refits. Their range is a sensitivity check and has no confidence-level interpretation.</p>
+  </section>
+  <footer><h2>Scope &amp; sources</h2>
+    <p>This Python analysis uses existing data and reproduces the overall meta-analysis. It cannot establish how any individual infant learns language. Groups from the same lab may share measurement conditions.</p>
+    <p><a href="https://doi.org/10.1177/2515245919900809">Original paper</a> ·
+    <a href="https://github.com/manybabies/mb1-analysis-public/tree/dc3eb5b3578057096d337203635c0759d2fc04b6">Source version</a> ·
+    <a href="groups.csv" download>108 groups (CSV)</a> · <a href="results.json" download>All fits (JSON)</a></p>
+    <p class="small">Independent student portfolio project. The ManyBabies Consortium conducted the original experiment.</p>
+  </footer>
+</main>
+<script src="app.js"></script>
+</html>
